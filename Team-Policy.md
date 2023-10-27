@@ -1,5 +1,5 @@
 # Meeting/digests Schedules
-* Stand-up meeting: to-be-determined
+* Stand-up meeting: 6pm - Wednesdays 
 * Weekly digests for the supervisor: On Mondays through email 
 * Progress discussion: On Tuesdays in-person during OST class break 
 
